@@ -1,0 +1,46 @@
+.ask-question {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ask-question h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.ask-question .form-group {
+  margin-bottom: 25px;
+}
+
+.ask-question .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.ask-question .form-group input,
+.ask-question .form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.ask-question .form-group textarea {
+  resize: vertical;
+}
+
+.ask-question .form-group small {
+  display: block;
+  margin-top: 5px;
+  color: #6c757d;
+  font-size: 12px;
+}
+
